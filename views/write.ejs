@@ -1,0 +1,43 @@
+<%- include("partials/header") %>
+                <section>
+                    <h1><%= pageTitle%></h1>
+
+                    <p><em><%= description%></em></p>
+
+                    <form action="/write" method="POST">
+                        <p>
+                            <label for="name">Your Name</label><br>
+                            <input type="text"
+                                   id="name"
+                                   name="name"
+                                   required>
+                        </p>
+
+                        <p>
+                            <label for="date">
+                                Date (MM/DD/YYYY)
+                            </label><br>
+
+                            <input type="text"
+                                id="date"
+                                name="date"
+                                required>   
+                        </p>
+
+                        <p>
+                            <label for="note">
+                                Your Note
+                            </label><br>
+
+                            <textarea id="note"
+                                      name="note"
+                                      rows="5"
+                                      required></textarea>
+                        </p>
+
+                        <button type="submit">
+                            Send
+                        </button>
+                    </form>
+                </section>
+<%- include("partials/footer") %>

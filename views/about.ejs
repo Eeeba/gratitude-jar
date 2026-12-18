@@ -1,0 +1,44 @@
+<%- include("partials/header") %>
+
+<link rel="stylesheet" href="/css/styles.css">
+    <p>
+    Total tips:
+    <strong><%= tips.length %></strong>
+    </p>
+
+        <h1>How Does This Work?</h1>
+        <section>
+            <h2>Write!</h2>
+            <p>
+            This app will let you write notes of gratitude and essentially collect them over time
+            in a digital jar. Just setup your account and you'll be ready to go! Head to the notes
+            route.
+            </p>
+            <p>
+        </section>
+        <section>
+            <h2>Retrieve!</h2>
+            <p>
+            To retrieve a gratitude note of yours, just visit the retrieve route and you can 
+            randomly pull a note you've written.
+            </p>
+        </section>
+
+        <% tips.forEach((tip) => { %>
+
+    <section>
+        <hr>
+        <h2><%= tip.name %></h2>
+
+        <p>
+            <strong>Category:</strong>
+            <%= tip.category %>
+        </p>
+
+        <p><%= tip.description %></p>
+        <hr>
+    </section>
+
+<% }); %>
+
+<%- include("partials/footer") %>
