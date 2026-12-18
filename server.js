@@ -95,9 +95,10 @@ app.use(express.static("public"));
 
 app.get("/", (req, res) => {
     res.send(`
+
         <link rel="stylesheet" href="/css/styles.css">
         <h1>Welcome to the Gratitude Jar.</h1>
-        <img src="/images/gratitude_note.jpg" alt="Gratitude Note" width="200" height="200">
+        <img src="/images/gratitude_note.jpg" alt="Gratitude Note" width="300" height="300">
         <p>Are you in need of finding positive ways of thinking? Well then,
         just start using the Gratitude Jar! Write as many notes at any time, 
         and collect them throughout the year to <strong>enrich your gratitude<strong>.</p>
